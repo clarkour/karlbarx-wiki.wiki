@@ -9,4 +9,4 @@ Thank you for using Karl Barx and please enjoy!
 
 
 ## Directory
-[Definitions](
+[Definitions](https://github.com/clarkour/karlbarx-wiki/wiki/EKaBOD)
