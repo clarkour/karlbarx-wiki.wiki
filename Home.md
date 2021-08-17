@@ -1,4 +1,4 @@
-### Welcome to the Karl Barx wiki!
+# Welcome to the Karl Barx wiki!
 
 This is a place that will primarily host two things:
 
