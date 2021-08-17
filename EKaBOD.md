@@ -1,5 +1,3 @@
-# EKaBOD
-
 Welcome to the Essential Karl Barx Online Dictionary, or EKaBOD for short!
 This dictionary's goal is to help readers understand everything they may need to know in the leftist sphere of the internet.
 The online Left (and, hell, the offline Left too for that matter) is a very wordy place.
